@@ -2,9 +2,9 @@
 
 # Code Security
 
-> **看清改动中的安全问题，定位证据切片并闭环复核修复结果。**
+> **提交前检查代码改动，把发现的问题定位到具体文件和代码行。**
 
-DeepSeek Harness（`>=0.2.2-rc.3`）代码安全工作台：默认 **OP-SEC 精密雷达态势仪**（暖陶瓷机身 + OLED 态势屏 + 24 点 LED 矩阵 + 代码显微舱，1 键切回经典列表），内置 13 套风格 × 8 套双层字体。
+在 DeepSeek Harness 中选择整个项目或本次 Git 改动，按风险查看相关文件和代码行。还可以审计依赖，修复后重新检查，或导出 SARIF 报告供团队复核。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/dsh-code-security)](https://www.npmjs.com/package/dsh-code-security) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-code-security-downloads.svg)](https://www.npmjs.com/package/dsh-code-security) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-code-security-total-downloads.svg)](https://www.npmjs.com/package/dsh-code-security)
 

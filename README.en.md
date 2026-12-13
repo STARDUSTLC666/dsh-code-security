@@ -2,9 +2,9 @@
 
 # Code Security
 
-> **Inspect security findings in your codebase, examine fault slices, and verify fixes end to end.**
+> **Review security findings in your changes before committing.**
 
-Code security workbench for DeepSeek Harness (`>=0.2.2-rc.3`): opens in the **OP-SEC Hardware Instrument Cockpit** (ceramic deck, OLED posture display, 24-dot LED Scan Matrix & Code Microscope, plus classic List view), across 13 styles × 8 fonts.
+Check the project or inspect a Git diff in DeepSeek Harness. Follow a finding to the relevant file and line, review dependency issues and rerun checks after a fix. Export SARIF for team review. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/dsh-code-security)](https://www.npmjs.com/package/dsh-code-security) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-code-security-downloads.svg)](https://www.npmjs.com/package/dsh-code-security) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-code-security-total-downloads.svg)](https://www.npmjs.com/package/dsh-code-security)
 
